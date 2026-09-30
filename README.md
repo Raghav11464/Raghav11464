@@ -1,3 +1,4 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=80&section=header" width="100%"/>
 <h1 align="center">Hi there, I'm Raghav Sharan Mishra 👋</h1>
 <h3 align="center">Final Year Undergrad at BMS Institute of Technology and Management, Bengaluru</h3>
 
@@ -116,8 +117,12 @@ A passionate and detail-oriented Information Science and Engineering student at 
 
 
 
+
 ## 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=Raghav11464&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Raghav11464&theme=github_dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Raghav11464&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=60&section=footer" width="100%"/>
+</div>
