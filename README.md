@@ -47,12 +47,58 @@
   </a>
 </p>
 
-## 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [**PayRelay — Secure Offline UPI Payment Prototype**](https://github.com/Raghav11464/PayRelay-Secured-Offline-UPI-Payment-Prototype) | Simulates mesh-routed deferred UPI settlement for zero-connectivity environments using hybrid encryption, pre-decryption idempotency deduplication, replay protection, and atomic ACID ledger updates with optimistic locking. | Java 17, Spring Boot 3, Spring Data JPA, H2, RSA-2048 OAEP + AES-256-GCM, JUnit 5 |
-| [**Distributed Task Processing Platform**](https://github.com/Raghav11464/Distributed-Job-Processing-System) | Fault-tolerant, event-driven two-service job processing system featuring the Transactional Outbox Pattern, idempotent consumers, 5s TTL-based delayed retries, Dead Letter Queue (DLQ), and a live monitoring web console. | Java 21, Spring Boot, RabbitMQ, MySQL 8, Spring Data JPA, Docker Compose |
+<h2>🚀 Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔐 PayRelay</h3>
+
+<strong>Secure Offline UPI Payment Prototype</strong>
+
+<p>Simulates mesh-routed deferred UPI settlement for zero-connectivity environments.</p>
+
+<strong>Key Features</strong>
+<ul>
+<li>Hybrid encryption (RSA + AES)</li>
+<li>Replay protection and idempotency</li>
+<li>Atomic ACID ledger updates</li>
+<li>Optimistic locking</li>
+</ul>
+
+<strong>Tech Stack</strong>
+<p>Java 17 · Spring Boot 3 · Spring Data JPA · H2 · RSA · AES-256-GCM · JUnit 5</p>
+
+<a href="YOUR_PAYRELAY_REPO_URL"><strong>View Repository →</strong></a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>⚙️ Distributed Task Processing</h3>
+
+<strong>Fault-Tolerant Job Processing Platform</strong>
+
+<p>An event-driven, two-service job processing system built for reliable asynchronous execution.</p>
+
+<strong>Key Features</strong>
+<ul>
+<li>Transactional Outbox Pattern</li>
+<li>Idempotent consumers</li>
+<li>Delayed retries and Dead Letter Queue</li>
+<li>Live monitoring web console</li>
+</ul>
+
+<strong>Tech Stack</strong>
+<p>Java 21 · Spring Boot · RabbitMQ · MySQL 8 · Spring Data JPA · Docker Compose</p>
+
+<a href="YOUR_JOB_PROCESSING_REPO_URL"><strong>View Repository →</strong></a>
+
+</td>
+</tr>
+</table>
+
 
 ## 🛠️ Tech Stack
 
