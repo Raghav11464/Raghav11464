@@ -71,7 +71,7 @@
 <strong>Tech Stack</strong>
 <p>Java 17 · Spring Boot 3 · Spring Data JPA · H2 · RSA · AES-256-GCM · JUnit 5</p>
 
-<a href="YOUR_PAYRELAY_REPO_URL"><strong>View Repository →</strong></a>
+<a href="https://github.com/Raghav11464/PayRelay-Secured-Offline-UPI-Payment-Prototype"><strong>View Repository →</strong></a>
 
 </td>
 <td width="50%" valign="top">
@@ -93,7 +93,7 @@
 <strong>Tech Stack</strong>
 <p>Java 21 · Spring Boot · RabbitMQ · MySQL 8 · Spring Data JPA · Docker Compose</p>
 
-<a href="YOUR_JOB_PROCESSING_REPO_URL"><strong>View Repository →</strong></a>
+<a href="https://github.com/Raghav11464/Distributed-Job-Processing-System"><strong>View Repository →</strong></a>
 
 </td>
 </tr>
