@@ -1,23 +1,62 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=80&section=header" width="100%"/>
+
 <h1 align="center">Hi there, I'm Raghav Sharan Mishra 👋</h1>
-<h3 align="center">Final Year Undergrad at BMS Institute of Technology and Management, Bengaluru</h3>
+<h3 align="center">Final Year ISE Student @ BMS Institute of Technology and Management, Bengaluru</h3>
 
-<img align="right" alt="coding" width="400" height="250" src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif">
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=raghav11464&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=raghav11464&label=Profile%20views&color=0e75b6&style=flat" alt="raghav11464" /> </p>
 
-A passionate and detail-oriented Information Science and Engineering student at BMS Institute of Technology, Bengaluru. I have a strong foundation in Data Structures and Applications, and object-oriented programming.
-* 🌱 I’m currently solving problems in **Java** and learning **Backend Development(Spring Boot)**
-* 🌱 📫 How to reach me: **raghavsharan2016@gmail.com** or connect with me on LinkedIn.
+<p>
+  A Final Year Information Science and Engineering student interested in
+  software development, problem-solving, and building reliable backend systems.
+  I enjoy understanding how things work under the hood and turning complex
+  problems into practical solutions.
+</p>
 
+<ul>
+  <li>💻 Working with <strong>Java, Data Structures & Algorithms, and Spring Boot</strong>.</li>
+  <li>⚙️ Interested in <strong>Backend Engineering, System Design, and Distributed Systems</strong>.</li>
+  <li>📫 Reach me at <a href="mailto:raghavsharan2016@gmail.com"><strong>raghavsharan2016@gmail.com</strong></a> or connect with me on <a href="https://linkedin.com/in/raghav-sharan-mishra"><strong>LinkedIn</strong></a>.</li>
+</ul>
 
 ## 💻 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/raghav-sharan-mishra) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/mishra._.ji._) [![Codolio](https://img.shields.io/badge/Codolio-%233B82F6.svg?logoColor=white)](https://www.codolio.com/profile/raghavsm005) [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116.svg?logo=LeetCode&logoColor=black)](https://leetcode.com/Raghav_Mishra005) [![CodeChef](https://img.shields.io/badge/CodeChef-%235B4638.svg?logo=CodeChef&logoColor=white)](https://www.codechef.com/users/raghavsharan05 ) [![Codeforces](https://img.shields.io/badge/Codeforces-445f9d.svg?logo=Codeforces&logoColor=white)](https://codeforces.com/profile/Raghav_mishra2005) [![Substack](https://img.shields.io/badge/Substack-%23FF6719.svg?logo=substack&logoColor=white)](https://rsm005.substack.com/)
 
+<p align="left">
+  <a href="https://linkedin.com/in/raghav-sharan-mishra" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:raghavsharan2016@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.codolio.com/profile/raghavsm005" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Codolio-3B82F6?style=for-the-badge&logoColor=white" alt="Codolio"/>
+  </a>
+  <a href="https://leetcode.com/Raghav_Mishra005" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+  <a href="https://www.codechef.com/users/raghavsharan05" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+  </a>
+  <a href="https://codeforces.com/profile/Raghav_mishra2005" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+  </a>
+  <a href="https://rsm005.substack.com/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"/>
+  </a>
+</p>
 
-<h2 align="left">🛠️ Tech Stack</h2>
+## 🚀 Featured Projects
 
-### Languages:
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| [**PayRelay — Secure Offline UPI Payment Prototype**](https://github.com/Raghav11464/PayRelay-Secured-Offline-UPI-Payment-Prototype) | Simulates mesh-routed deferred UPI settlement for zero-connectivity environments using hybrid encryption, pre-decryption idempotency deduplication, replay protection, and atomic ACID ledger updates with optimistic locking. | Java 17, Spring Boot 3, Spring Data JPA, H2, RSA-2048 OAEP + AES-256-GCM, JUnit 5 |
+| [**Distributed Task Processing Platform**](https://github.com/Raghav11464/Distributed-Job-Processing-System) | Fault-tolerant, event-driven two-service job processing system featuring the Transactional Outbox Pattern, idempotent consumers, 5s TTL-based delayed retries, Dead Letter Queue (DLQ), and a live monitoring web console. | Java 21, Spring Boot, RabbitMQ, MySQL 8, Spring Data JPA, Docker Compose |
+
+## 🛠️ Tech Stack
+
+**Languages:**<br/>
 <p align="left">
   <a href="https://www.java.com" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
@@ -26,36 +65,36 @@ A passionate and detail-oriented Information Science and Engineering student at 
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   </a>
   <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+    <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
   </a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
   </a>
 </p>
 
-### Backend:
+**Backend:**<br/>
 <p align="left">
   <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
   </a>
   <a href="https://spring.io/projects/spring-framework" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/RESTful_APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="RESTful APIs"/>
+    <img src="https://img.shields.io/badge/RESTful_APIs-009688?style=for-the-badge&logo=swagger&logoColor=white" alt="RESTful APIs"/>
   </a>
   <a href="https://hibernate.org/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate"/>
   </a>
   <a href="https://jakarta.ee/specifications/persistence/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=java&logoColor=white" alt="JPA"/>
+    <img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=openjdk&logoColor=white" alt="JPA"/>
   </a>
   <a href="https://spring.io/projects/spring-security" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security"/>
   </a>
   <a href="https://jwt.io/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+    <img src="https://img.shields.io/badge/JWT-2D3748?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
   </a>
 </p>
 
-### Frontend:
+**Frontend:**<br/>
 <p align="left">
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
@@ -71,7 +110,7 @@ A passionate and detail-oriented Information Science and Engineering student at 
   </a>
 </p>
 
-### Databases:
+**Databases:**<br/>
 <p align="left">
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
@@ -87,19 +126,19 @@ A passionate and detail-oriented Information Science and Engineering student at 
   </a>
 </p>
 
-### Frameworks & Tools:
+**Frameworks & Tools:**<br/>
 <p align="left">
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
   </a>
   <a href="https://github.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-2D3748?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
+    <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
   </a>
   <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ IDEA"/>
+    <img src="https://img.shields.io/badge/IntelliJ_IDEA-2D3748?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
   </a>
   <a href="https://maven.apache.org/" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
@@ -109,20 +148,26 @@ A passionate and detail-oriented Information Science and Engineering student at 
   </a>
 </p>
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img
+    height="170"
+    src="https://github-readme-stats.vercel.app/api?username=Raghav11464&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true"
+    alt="GitHub Stats"
+  />
+  &nbsp;&nbsp;
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raghav11464&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact&title_color=4facfe" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com/?user=Raghav11464&theme=github_dark&hide_border=true&stroke=4facfe&ring=4facfe&fire=00f2fe&currStreakLabel=4facfe&dates=8b949e&sideNums=ffffff&sideLabels=c9d1d9&currStreakNum=ffffff" alt="GitHub Streak" />
+</p>
+
 ## 📈 GitHub Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph-ten-rho.vercel.app/graph?username=raghav11464&bg_color=0d1117&color=58a6ff&line=3fb950&point=ffffff&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph-ten-rho.vercel.app/graph?username=raghav11464&bg_color=0d1117&color=4facfe&line=00f2fe&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
 </p>
 
-
-
-
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.shion.dev/api?username=Raghav11464&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Raghav11464&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Raghav11464&theme=github_dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:4facfe&height=60&section=footer" width="100%"/>
-</div>
